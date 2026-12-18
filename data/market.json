@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:12:07.380848+00:00",
+  "updatedAt": "2026-12-18T01:31:16.560016+00:00",
   "provider": "Yahoo Finance chart endpoint via GitHub Actions",
   "methodology": {
     "dailyMove": "regular market price versus previous valid adjusted daily session close",
@@ -9,7 +9,7 @@
     "AAOI": {
       "symbol": "AAOI",
       "price": 37.24,
-      "previousClose": 33.25,
+      "previousClose": 31.719999,
       "currency": "USD",
       "exchange": "NGM",
       "marketState": null,
@@ -62,12 +62,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:52.382911+00:00"
+      "updatedAt": "2026-12-18T01:31:00.662949+00:00"
     },
     "SIVE": {
       "symbol": "SIVE.ST",
       "price": 14.05,
-      "previousClose": 12.16,
+      "previousClose": 11.86,
       "currency": "SEK",
       "exchange": "STO",
       "marketState": null,
@@ -104,12 +104,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:52.689365+00:00"
+      "updatedAt": "2026-12-18T01:31:00.984555+00:00"
     },
     "IQE": {
       "symbol": "IQE.L",
       "price": 28.35,
-      "previousClose": 25.450001,
+      "previousClose": 25.6,
       "currency": "GBp",
       "exchange": "LSE",
       "marketState": null,
@@ -146,12 +146,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:53.307459+00:00"
+      "updatedAt": "2026-12-18T01:31:01.689748+00:00"
     },
     "AXTI": {
       "symbol": "AXTI",
       "price": 38.56,
-      "previousClose": 35.259998,
+      "previousClose": 31.68,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -188,12 +188,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:53.613958+00:00"
+      "updatedAt": "2026-12-18T01:31:02.003370+00:00"
     },
     "POET": {
       "symbol": "POET",
       "price": 4.22,
-      "previousClose": 3.84,
+      "previousClose": 3.67,
       "currency": "USD",
       "exchange": "NCM",
       "marketState": null,
@@ -230,12 +230,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:53.908033+00:00"
+      "updatedAt": "2026-12-18T01:31:02.323638+00:00"
     },
     "ARM": {
       "symbol": "ARM",
       "price": 192.6,
-      "previousClose": 170.789993,
+      "previousClose": 156.440002,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -260,12 +260,12 @@
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-17T22:11:54.210962+00:00"
+      "updatedAt": "2026-12-18T01:31:02.644336+00:00"
     },
     "MRVL": {
       "symbol": "MRVL",
       "price": 176.685,
-      "previousClose": 159.149994,
+      "previousClose": 149.160004,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -306,12 +306,12 @@
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-17T22:11:54.528641+00:00"
+      "updatedAt": "2026-12-18T01:31:02.975974+00:00"
     },
     "INTC": {
       "symbol": "INTC",
       "price": 58.59,
-      "previousClose": 53.650002,
+      "previousClose": 51.32,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -336,12 +336,12 @@
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-17T22:11:54.846227+00:00"
+      "updatedAt": "2026-12-18T01:31:03.311403+00:00"
     },
     "LITE": {
       "symbol": "LITE",
       "price": 699.42,
-      "previousClose": 630.440002,
+      "previousClose": 585.280029,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -366,12 +366,12 @@
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-17T22:11:55.144859+00:00"
+      "updatedAt": "2026-12-18T01:31:03.618479+00:00"
     },
     "EWY": {
       "symbol": "EWY",
       "price": 128.78,
-      "previousClose": 123.529999,
+      "previousClose": 119.32,
       "currency": "USD",
       "exchange": "PCX",
       "marketState": null,
@@ -396,12 +396,12 @@
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-17T22:11:55.468544+00:00"
+      "updatedAt": "2026-12-18T01:31:03.942133+00:00"
     },
     "TSEM": {
       "symbol": "TSEM",
       "price": 150.73,
-      "previousClose": 137.100006,
+      "previousClose": 123.18,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -426,12 +426,12 @@
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-17T22:11:55.767070+00:00"
+      "updatedAt": "2026-12-18T01:31:04.248634+00:00"
     },
     "AEHR": {
       "symbol": "AEHR",
       "price": 55.01,
-      "previousClose": 48.630001,
+      "previousClose": 43.360001,
       "currency": "USD",
       "exchange": "NCM",
       "marketState": null,
@@ -472,12 +472,12 @@
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-17T22:11:56.076541+00:00"
+      "updatedAt": "2026-12-18T01:31:04.560155+00:00"
     },
     "MU": {
       "symbol": "MU",
       "price": 859.81,
-      "previousClose": 801.789978,
+      "previousClose": 743.26001,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -502,12 +502,12 @@
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-17T22:11:56.406042+00:00"
+      "updatedAt": "2026-12-18T01:31:04.885206+00:00"
     },
     "AMS-OSRAM": {
       "symbol": "AMS.SW",
       "price": 18.42,
-      "previousClose": 16.690001,
+      "previousClose": 16.18,
       "currency": "CHF",
       "exchange": "EBS",
       "marketState": null,
@@ -532,12 +532,12 @@
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-17T22:11:56.738634+00:00"
+      "updatedAt": "2026-12-18T01:31:05.246442+00:00"
     },
     "SPCX": {
       "symbol": "SPCX",
       "price": 152.41,
-      "previousClose": 147.210007,
+      "previousClose": 149.25,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -578,12 +578,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:57.042743+00:00"
+      "updatedAt": "2026-12-18T01:31:05.558444+00:00"
     },
     "CBRS": {
       "symbol": "CBRS",
       "price": 141.5,
-      "previousClose": 127.610001,
+      "previousClose": 108.970001,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -608,12 +608,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:57.347627+00:00"
+      "updatedAt": "2026-12-18T01:31:05.869633+00:00"
     },
     "ORCL": {
       "symbol": "ORCL",
       "price": 120.01,
-      "previousClose": 112.419998,
+      "previousClose": 108.32,
       "currency": "USD",
       "exchange": "NYQ",
       "marketState": null,
@@ -638,12 +638,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:57.665473+00:00"
+      "updatedAt": "2026-12-18T01:31:06.248260+00:00"
     },
     "NVTS": {
       "symbol": "NVTS",
       "price": 7.66,
-      "previousClose": 6.92,
+      "previousClose": 6.68,
       "currency": "USD",
       "exchange": "NGM",
       "marketState": null,
@@ -668,12 +668,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:57.971729+00:00"
+      "updatedAt": "2026-12-18T01:31:06.558106+00:00"
     },
     "6976": {
       "symbol": "6976.T",
-      "price": 7821.0,
-      "previousClose": 7332.0,
+      "price": 8014.0,
+      "previousClose": 7821.0,
       "currency": "JPY",
       "exchange": "JPX",
       "marketState": null,
@@ -683,14 +683,14 @@
         "sessionDate": "2026-08-17",
         "price": 11239.102539,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -30.4126
+        "performancePct": -28.6954
       },
       "lastActionAnchor": {
         "eventAt": "2026-08-17T02:52:12.000Z",
         "sessionDate": "2026-08-17",
         "price": 11239.102539,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -30.4126
+        "performancePct": -28.6954
       },
       "creatorAnchors": {
         "serenity": {
@@ -699,23 +699,23 @@
             "sessionDate": "2026-08-17",
             "price": 11239.102539,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -30.4126
+            "performancePct": -28.6954
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-17T02:52:12.000Z",
             "sessionDate": "2026-08-17",
             "price": 11239.102539,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -30.4126
+            "performancePct": -28.6954
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:58.294114+00:00"
+      "updatedAt": "2026-12-18T01:31:06.882166+00:00"
     },
     "2492": {
       "symbol": "2492.TW",
-      "price": 240.5,
-      "previousClose": 219.0,
+      "price": 235.0,
+      "previousClose": 240.5,
       "currency": "TWD",
       "exchange": "TAI",
       "marketState": null,
@@ -725,14 +725,14 @@
         "sessionDate": "2026-08-17",
         "price": 291.5,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -17.4957
+        "performancePct": -19.3825
       },
       "lastActionAnchor": {
         "eventAt": "2026-08-17T03:11:28.000Z",
         "sessionDate": "2026-08-17",
         "price": 291.5,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -17.4957
+        "performancePct": -19.3825
       },
       "creatorAnchors": {
         "serenity": {
@@ -741,22 +741,22 @@
             "sessionDate": "2026-08-17",
             "price": 291.5,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -17.4957
+            "performancePct": -19.3825
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-17T03:11:28.000Z",
             "sessionDate": "2026-08-17",
             "price": 291.5,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -17.4957
+            "performancePct": -19.3825
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:58.620997+00:00"
+      "updatedAt": "2026-12-18T01:31:07.257922+00:00"
     },
     "EOS.AX": {
       "symbol": "EOS.AX",
-      "price": 6.56,
+      "price": 6.7,
       "previousClose": 6.56,
       "currency": "AUD",
       "exchange": "ASX",
@@ -771,23 +771,23 @@
             "sessionDate": "2026-08-21",
             "price": 8.9,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -26.2921
+            "performancePct": -24.7191
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-26T02:11:31.000Z",
             "sessionDate": "2026-08-26",
             "price": 11.24,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -41.637
+            "performancePct": -40.3915
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:58.929889+00:00"
+      "updatedAt": "2026-12-18T01:31:07.578353+00:00"
     },
     "ADYEN": {
       "symbol": "ADYEN.AS",
       "price": 804.5,
-      "previousClose": 793.799988,
+      "previousClose": 801.400024,
       "currency": "EUR",
       "exchange": "AMS",
       "marketState": null,
@@ -812,12 +812,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:59.262705+00:00"
+      "updatedAt": "2026-12-18T01:31:07.919159+00:00"
     },
     "AMZN": {
       "symbol": "AMZN",
       "price": 259.43,
-      "previousClose": 250.289993,
+      "previousClose": 250.869995,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -842,12 +842,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:59.577495+00:00"
+      "updatedAt": "2026-12-18T01:31:08.220877+00:00"
     },
     "ASTS": {
       "symbol": "ASTS",
       "price": 25.96,
-      "previousClose": 23.02,
+      "previousClose": 22.98,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -872,12 +872,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:59.887303+00:00"
+      "updatedAt": "2026-12-18T01:31:08.575539+00:00"
     },
     "AXON": {
       "symbol": "AXON",
       "price": 414.61,
-      "previousClose": 391.279999,
+      "previousClose": 391.940002,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -902,12 +902,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:00.196945+00:00"
+      "updatedAt": "2026-12-18T01:31:08.899383+00:00"
     },
     "BEPC": {
       "symbol": "BEPC",
       "price": 34.82,
-      "previousClose": 34.509998,
+      "previousClose": 34.860001,
       "currency": "USD",
       "exchange": "NYQ",
       "marketState": null,
@@ -932,12 +932,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:00.525615+00:00"
+      "updatedAt": "2026-12-18T01:31:09.220334+00:00"
     },
     "CRWD": {
       "symbol": "CRWD",
       "price": 241.1,
-      "previousClose": 235.130005,
+      "previousClose": 231.75,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -962,12 +962,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:00.831701+00:00"
+      "updatedAt": "2026-12-18T01:31:09.526809+00:00"
     },
     "CWEN": {
       "symbol": "CWEN",
       "price": 32.12,
-      "previousClose": 31.67,
+      "previousClose": 31.48,
       "currency": "USD",
       "exchange": "NYQ",
       "marketState": null,
@@ -992,12 +992,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:01.141304+00:00"
+      "updatedAt": "2026-12-18T01:31:09.892801+00:00"
     },
     "GOOGL": {
       "symbol": "GOOGL",
       "price": 279.92,
-      "previousClose": 266.0,
+      "previousClose": 262.570007,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -1022,12 +1022,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:01.462346+00:00"
+      "updatedAt": "2026-12-18T01:31:10.214463+00:00"
     },
     "GRG": {
       "symbol": "GRG.L",
       "price": 2218.0,
-      "previousClose": 2240.0,
+      "previousClose": 2246.0,
       "currency": "GBp",
       "exchange": "LSE",
       "marketState": null,
@@ -1052,12 +1052,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:01.787963+00:00"
+      "updatedAt": "2026-12-18T01:31:10.556644+00:00"
     },
     "IBE": {
       "symbol": "IBE.MC",
       "price": 23.3,
-      "previousClose": 23.040001,
+      "previousClose": 23.360001,
       "currency": "EUR",
       "exchange": "MCE",
       "marketState": null,
@@ -1082,12 +1082,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:02.121344+00:00"
+      "updatedAt": "2026-12-18T01:31:10.962676+00:00"
     },
     "IIND": {
       "symbol": "IIND.L",
       "price": 7.451,
-      "previousClose": 7.412,
+      "previousClose": 7.458,
       "currency": "GBP",
       "exchange": "LSE",
       "marketState": null,
@@ -1112,12 +1112,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:02.441243+00:00"
+      "updatedAt": "2026-12-18T01:31:11.269711+00:00"
     },
     "IREN": {
       "symbol": "IREN",
       "price": 13.19,
-      "previousClose": 12.29,
+      "previousClose": 11.84,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -1142,12 +1142,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:02.738741+00:00"
+      "updatedAt": "2026-12-18T01:31:11.616699+00:00"
     },
     "ISRG": {
       "symbol": "ISRG",
       "price": 410.22,
-      "previousClose": 407.170013,
+      "previousClose": 401.790009,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -1172,12 +1172,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:03.050261+00:00"
+      "updatedAt": "2026-12-18T01:31:11.998733+00:00"
     },
     "LMT": {
       "symbol": "LMT",
       "price": 582.65,
-      "previousClose": 578.299988,
+      "previousClose": 588.219971,
       "currency": "USD",
       "exchange": "NYQ",
       "marketState": null,
@@ -1202,12 +1202,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:03.404546+00:00"
+      "updatedAt": "2026-12-18T01:31:12.366384+00:00"
     },
     "MELI": {
       "symbol": "MELI",
       "price": 1445.32,
-      "previousClose": 1418.380005,
+      "previousClose": 1394.97998,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -1232,12 +1232,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:03.712144+00:00"
+      "updatedAt": "2026-12-18T01:31:12.683458+00:00"
     },
     "NKTR": {
       "symbol": "NKTR",
       "price": 28.46,
-      "previousClose": 26.940001,
+      "previousClose": 27.33,
       "currency": "USD",
       "exchange": "NCM",
       "marketState": null,
@@ -1262,12 +1262,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:04.020997+00:00"
+      "updatedAt": "2026-12-18T01:31:13.015875+00:00"
     },
     "NU": {
       "symbol": "NU",
       "price": 12.64,
-      "previousClose": 12.32,
+      "previousClose": 12.54,
       "currency": "USD",
       "exchange": "NYQ",
       "marketState": null,
@@ -1292,12 +1292,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:04.330878+00:00"
+      "updatedAt": "2026-12-18T01:31:13.323935+00:00"
     },
     "NVDA": {
       "symbol": "NVDA",
       "price": 137.77,
-      "previousClose": 123.279999,
+      "previousClose": 119.220001,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -1322,12 +1322,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:04.645718+00:00"
+      "updatedAt": "2026-12-18T01:31:13.655127+00:00"
     },
     "NVO": {
       "symbol": "NVO",
       "price": 40.21,
-      "previousClose": 39.610001,
+      "previousClose": 39.889999,
       "currency": "USD",
       "exchange": "NYQ",
       "marketState": null,
@@ -1352,12 +1352,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:05.000081+00:00"
+      "updatedAt": "2026-12-18T01:31:14.005170+00:00"
     },
     "PANW": {
       "symbol": "PANW",
       "price": 465.99,
-      "previousClose": 455.269989,
+      "previousClose": 439.640015,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -1382,12 +1382,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:05.299264+00:00"
+      "updatedAt": "2026-12-18T01:31:14.348380+00:00"
     },
     "PLTR": {
       "symbol": "PLTR",
       "price": 194.8,
-      "previousClose": 182.960007,
+      "previousClose": 177.960007,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -1412,12 +1412,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:05.600285+00:00"
+      "updatedAt": "2026-12-18T01:31:14.693456+00:00"
     },
     "RKLB": {
       "symbol": "RKLB",
       "price": 56.75,
-      "previousClose": 53.790001,
+      "previousClose": 57.02,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -1442,12 +1442,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:05.904334+00:00"
+      "updatedAt": "2026-12-18T01:31:15.006026+00:00"
     },
     "SE": {
       "symbol": "SE",
       "price": 71.93,
-      "previousClose": 71.190002,
+      "previousClose": 73.230003,
       "currency": "USD",
       "exchange": "NYQ",
       "marketState": null,
@@ -1472,12 +1472,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:06.211319+00:00"
+      "updatedAt": "2026-12-18T01:31:15.334635+00:00"
     },
     "TMDX": {
       "symbol": "TMDX",
       "price": 91.99,
-      "previousClose": 90.410004,
+      "previousClose": 93.889999,
       "currency": "USD",
       "exchange": "NGM",
       "marketState": null,
@@ -1502,12 +1502,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:06.512437+00:00"
+      "updatedAt": "2026-12-18T01:31:15.675294+00:00"
     },
     "TSLA": {
       "symbol": "TSLA",
       "price": 376.03,
-      "previousClose": 363.559998,
+      "previousClose": 366.179993,
       "currency": "USD",
       "exchange": "NMS",
       "marketState": null,
@@ -1532,12 +1532,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:06.811996+00:00"
+      "updatedAt": "2026-12-18T01:31:15.997553+00:00"
     },
     "UBER": {
       "symbol": "UBER",
       "price": 58.93,
-      "previousClose": 58.299999,
+      "previousClose": 57.610001,
       "currency": "USD",
       "exchange": "NYQ",
       "marketState": null,
@@ -1562,7 +1562,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:12:07.130709+00:00"
+      "updatedAt": "2026-12-18T01:31:16.309872+00:00"
     },
     "CCXI": {
       "symbol": "CCXI",
@@ -1620,7 +1620,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T22:11:52.998909+00:00"
+      "updatedAt": "2026-12-18T01:31:01.303969+00:00"
     }
   },
   "failures": [],
