@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:04:27.977870+00:00",
+  "updatedAt": "2026-12-23T23:44:45.107563+00:00",
   "provider": "Yahoo Finance chart endpoint via GitHub Actions",
   "methodology": {
     "dailyMove": "regular market price versus previous valid adjusted daily session close",
@@ -8,7 +8,7 @@
   "quotes": {
     "AAOI": {
       "symbol": "AAOI",
-      "price": 31.401,
+      "price": 32.34,
       "previousClose": 34.400002,
       "currency": "USD",
       "exchange": "NGM",
@@ -19,14 +19,14 @@
         "sessionDate": "2026-08-18",
         "price": 131.410004,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -76.1046
+        "performancePct": -75.39
       },
       "lastActionAnchor": {
         "eventAt": "2026-08-24T11:00:56.000Z",
         "sessionDate": "2026-08-24",
         "price": 107.629997,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -70.825
+        "performancePct": -69.9526
       },
       "creatorAnchors": {
         "luminara": {
@@ -35,14 +35,14 @@
             "sessionDate": "2026-08-24",
             "price": 107.629997,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -70.825
+            "performancePct": -69.9526
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-22T15:36:24.000Z",
             "sessionDate": "2026-08-24",
             "price": 107.629997,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -70.825
+            "performancePct": -69.9526
           }
         },
         "serenity": {
@@ -51,23 +51,23 @@
             "sessionDate": "2026-08-18",
             "price": 131.410004,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -76.1046
+            "performancePct": -75.39
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-24T11:00:56.000Z",
             "sessionDate": "2026-08-24",
             "price": 107.629997,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -70.825
+            "performancePct": -69.9526
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:11.857884+00:00"
+      "updatedAt": "2026-12-23T23:44:29.993581+00:00"
     },
     "SIVE": {
       "symbol": "SIVE.ST",
       "price": 13.43,
-      "previousClose": 13.5,
+      "previousClose": 13.68,
       "currency": "SEK",
       "exchange": "STO",
       "marketState": null,
@@ -104,7 +104,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:12.186673+00:00"
+      "updatedAt": "2026-12-23T23:44:30.299639+00:00"
     },
     "IQE": {
       "symbol": "IQE.L",
@@ -146,11 +146,11 @@
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:12.820665+00:00"
+      "updatedAt": "2026-12-23T23:44:30.910494+00:00"
     },
     "AXTI": {
       "symbol": "AXTI",
-      "price": 34.86,
+      "price": 36.6,
       "previousClose": 40.700001,
       "currency": "USD",
       "exchange": "NMS",
@@ -161,14 +161,14 @@
         "sessionDate": "2026-08-13",
         "price": 77.449997,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -54.9903
+        "performancePct": -52.7437
       },
       "lastActionAnchor": {
         "eventAt": "2026-08-13T17:46:00+10:00",
         "sessionDate": "2026-08-13",
         "price": 77.449997,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -54.9903
+        "performancePct": -52.7437
       },
       "creatorAnchors": {
         "serenity": {
@@ -177,22 +177,22 @@
             "sessionDate": "2026-08-13",
             "price": 77.449997,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -54.9903
+            "performancePct": -52.7437
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-13T17:46:00+10:00",
             "sessionDate": "2026-08-13",
             "price": 77.449997,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -54.9903
+            "performancePct": -52.7437
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:13.143538+00:00"
+      "updatedAt": "2026-12-23T23:44:31.223015+00:00"
     },
     "POET": {
       "symbol": "POET",
-      "price": 3.83,
+      "price": 3.88,
       "previousClose": 4.08,
       "currency": "USD",
       "exchange": "NCM",
@@ -203,14 +203,14 @@
         "sessionDate": "2026-08-13",
         "price": 8.91,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -57.0146
+        "performancePct": -56.4534
       },
       "lastActionAnchor": {
         "eventAt": "2026-08-13T18:17:00+10:00",
         "sessionDate": "2026-08-13",
         "price": 8.91,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -57.0146
+        "performancePct": -56.4534
       },
       "creatorAnchors": {
         "serenity": {
@@ -219,22 +219,22 @@
             "sessionDate": "2026-08-13",
             "price": 8.91,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -57.0146
+            "performancePct": -56.4534
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-13T18:17:00+10:00",
             "sessionDate": "2026-08-13",
             "price": 8.91,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -57.0146
+            "performancePct": -56.4534
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:13.459610+00:00"
+      "updatedAt": "2026-12-23T23:44:31.535727+00:00"
     },
     "ARM": {
       "symbol": "ARM",
-      "price": 185.175,
+      "price": 187.6,
       "previousClose": 197.199997,
       "currency": "USD",
       "exchange": "NMS",
@@ -245,7 +245,7 @@
         "sessionDate": "2026-08-17",
         "price": 271.429993,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -31.778
+        "performancePct": -30.8846
       },
       "lastActionAnchor": null,
       "creatorAnchors": {
@@ -255,16 +255,16 @@
             "sessionDate": "2026-08-17",
             "price": 271.429993,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -31.778
+            "performancePct": -30.8846
           },
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-23T19:04:13.794297+00:00"
+      "updatedAt": "2026-12-23T23:44:31.836753+00:00"
     },
     "MRVL": {
       "symbol": "MRVL",
-      "price": 161.34,
+      "price": 164.58,
       "previousClose": 174.899994,
       "currency": "USD",
       "exchange": "NMS",
@@ -275,7 +275,7 @@
         "sessionDate": "2026-08-17",
         "price": 234.278809,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -31.1333
+        "performancePct": -29.7504
       },
       "lastActionAnchor": null,
       "creatorAnchors": {
@@ -285,14 +285,14 @@
             "sessionDate": "2026-08-24",
             "price": 229.239899,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -29.6196
+            "performancePct": -28.2062
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-22T10:21:26.000Z",
             "sessionDate": "2026-08-24",
             "price": 229.239899,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -29.6196
+            "performancePct": -28.2062
           }
         },
         "serenity": {
@@ -301,16 +301,16 @@
             "sessionDate": "2026-08-17",
             "price": 234.278809,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -31.1333
+            "performancePct": -29.7504
           },
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-23T19:04:14.111279+00:00"
+      "updatedAt": "2026-12-23T23:44:32.146978+00:00"
     },
     "INTC": {
       "symbol": "INTC",
-      "price": 56.865,
+      "price": 58.0,
       "previousClose": 59.200001,
       "currency": "USD",
       "exchange": "NMS",
@@ -321,7 +321,7 @@
         "sessionDate": "2026-08-17",
         "price": 103.489998,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -45.0527
+        "performancePct": -43.9559
       },
       "lastActionAnchor": null,
       "creatorAnchors": {
@@ -331,16 +331,16 @@
             "sessionDate": "2026-08-17",
             "price": 103.489998,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -45.0527
+            "performancePct": -43.9559
           },
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-23T19:04:14.518122+00:00"
+      "updatedAt": "2026-12-23T23:44:32.551042+00:00"
     },
     "LITE": {
       "symbol": "LITE",
-      "price": 633.645,
+      "price": 643.99,
       "previousClose": 688.780029,
       "currency": "USD",
       "exchange": "NMS",
@@ -351,7 +351,7 @@
         "sessionDate": "2026-08-17",
         "price": 968.900024,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -34.6016
+        "performancePct": -33.5339
       },
       "lastActionAnchor": null,
       "creatorAnchors": {
@@ -361,16 +361,16 @@
             "sessionDate": "2026-08-17",
             "price": 968.900024,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -34.6016
+            "performancePct": -33.5339
           },
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-23T19:04:14.836707+00:00"
+      "updatedAt": "2026-12-23T23:44:32.859912+00:00"
     },
     "EWY": {
       "symbol": "EWY",
-      "price": 126.535,
+      "price": 127.34,
       "previousClose": 127.410004,
       "currency": "USD",
       "exchange": "PCX",
@@ -381,7 +381,7 @@
         "sessionDate": "2026-08-17",
         "price": 163.756516,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -22.7298
+        "performancePct": -22.2382
       },
       "lastActionAnchor": null,
       "creatorAnchors": {
@@ -391,16 +391,16 @@
             "sessionDate": "2026-08-17",
             "price": 163.756516,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -22.7298
+            "performancePct": -22.2382
           },
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-23T19:04:15.176375+00:00"
+      "updatedAt": "2026-12-23T23:44:33.182810+00:00"
     },
     "TSEM": {
       "symbol": "TSEM",
-      "price": 135.455,
+      "price": 138.2,
       "previousClose": 146.410004,
       "currency": "USD",
       "exchange": "NMS",
@@ -411,7 +411,7 @@
         "sessionDate": "2026-08-17",
         "price": 263.730011,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -48.6388
+        "performancePct": -47.5979
       },
       "lastActionAnchor": null,
       "creatorAnchors": {
@@ -421,16 +421,16 @@
             "sessionDate": "2026-08-17",
             "price": 263.730011,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -48.6388
+            "performancePct": -47.5979
           },
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-23T19:04:15.500225+00:00"
+      "updatedAt": "2026-12-23T23:44:33.510492+00:00"
     },
     "AEHR": {
       "symbol": "AEHR",
-      "price": 51.55,
+      "price": 52.64,
       "previousClose": 57.82,
       "currency": "USD",
       "exchange": "NCM",
@@ -441,7 +441,7 @@
         "sessionDate": "2026-08-17",
         "price": 145.610001,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -64.5972
+        "performancePct": -63.8486
       },
       "lastActionAnchor": null,
       "creatorAnchors": {
@@ -451,14 +451,14 @@
             "sessionDate": "2026-08-19",
             "price": 107.959999,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -52.2508
+            "performancePct": -51.2412
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-19T15:38:30.000Z",
             "sessionDate": "2026-08-19",
             "price": 107.959999,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -52.2508
+            "performancePct": -51.2412
           }
         },
         "serenity": {
@@ -467,16 +467,16 @@
             "sessionDate": "2026-08-17",
             "price": 145.610001,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -64.5972
+            "performancePct": -63.8486
           },
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-23T19:04:15.871692+00:00"
+      "updatedAt": "2026-12-23T23:44:33.820528+00:00"
     },
     "MU": {
       "symbol": "MU",
-      "price": 771.07,
+      "price": 771.03,
       "previousClose": 800.0,
       "currency": "USD",
       "exchange": "NMS",
@@ -487,7 +487,7 @@
         "sessionDate": "2026-08-17",
         "price": 1011.59082,
         "method": "first-market-close-on-or-after-disclosure-date",
-        "performancePct": -23.7765
+        "performancePct": -23.7804
       },
       "lastActionAnchor": null,
       "creatorAnchors": {
@@ -497,17 +497,17 @@
             "sessionDate": "2026-08-17",
             "price": 1011.59082,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -23.7765
+            "performancePct": -23.7804
           },
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-23T19:04:16.204363+00:00"
+      "updatedAt": "2026-12-23T23:44:34.142008+00:00"
     },
     "AMS-OSRAM": {
       "symbol": "AMS.SW",
       "price": 18.01,
-      "previousClose": 17.9,
+      "previousClose": 18.75,
       "currency": "CHF",
       "exchange": "EBS",
       "marketState": null,
@@ -532,11 +532,11 @@
           "lastActionAnchor": null
         }
       },
-      "updatedAt": "2026-12-23T19:04:16.535369+00:00"
+      "updatedAt": "2026-12-23T23:44:34.496418+00:00"
     },
     "SPCX": {
       "symbol": "SPCX",
-      "price": 157.12,
+      "price": 154.91,
       "previousClose": 151.770004,
       "currency": "USD",
       "exchange": "NMS",
@@ -551,14 +551,14 @@
             "sessionDate": "2026-08-17",
             "price": 146.229996,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 7.4472
+            "performancePct": 5.9359
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 146.229996,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 7.4472
+            "performancePct": 5.9359
           }
         },
         "luminara": {
@@ -567,22 +567,22 @@
             "sessionDate": "2026-08-19",
             "price": 139.649994,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 12.5099
+            "performancePct": 10.9273
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-19T05:46:24.000Z",
             "sessionDate": "2026-08-19",
             "price": 139.649994,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 12.5099
+            "performancePct": 10.9273
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:16.858897+00:00"
+      "updatedAt": "2026-12-23T23:44:34.800505+00:00"
     },
     "CBRS": {
       "symbol": "CBRS",
-      "price": 130.42,
+      "price": 130.3,
       "previousClose": 141.380005,
       "currency": "USD",
       "exchange": "NMS",
@@ -597,22 +597,22 @@
             "sessionDate": "2026-08-19",
             "price": 215.690002,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -39.5336
+            "performancePct": -39.5892
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-19T05:46:24.000Z",
             "sessionDate": "2026-08-19",
             "price": 215.690002,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -39.5336
+            "performancePct": -39.5892
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:17.163007+00:00"
+      "updatedAt": "2026-12-23T23:44:35.114058+00:00"
     },
     "ORCL": {
       "symbol": "ORCL",
-      "price": 118.24,
+      "price": 117.82,
       "previousClose": 120.980003,
       "currency": "USD",
       "exchange": "NYQ",
@@ -627,22 +627,22 @@
             "sessionDate": "2026-08-19",
             "price": 143.280075,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -17.4763
+            "performancePct": -17.7694
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-19T05:46:24.000Z",
             "sessionDate": "2026-08-19",
             "price": 143.280075,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -17.4763
+            "performancePct": -17.7694
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:17.522059+00:00"
+      "updatedAt": "2026-12-23T23:44:35.424210+00:00"
     },
     "NVTS": {
       "symbol": "NVTS",
-      "price": 6.99,
+      "price": 7.09,
       "previousClose": 7.82,
       "currency": "USD",
       "exchange": "NGM",
@@ -657,23 +657,23 @@
             "sessionDate": "2026-08-19",
             "price": 12.83,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -45.5183
+            "performancePct": -44.7389
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-19T05:46:24.000Z",
             "sessionDate": "2026-08-19",
             "price": 12.83,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -45.5183
+            "performancePct": -44.7389
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:17.836446+00:00"
+      "updatedAt": "2026-12-23T23:44:35.741627+00:00"
     },
     "6976": {
       "symbol": "6976.T",
       "price": 7499.0,
-      "previousClose": 7825.0,
+      "previousClose": 7653.0,
       "currency": "JPY",
       "exchange": "JPX",
       "marketState": null,
@@ -710,12 +710,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:18.177600+00:00"
+      "updatedAt": "2026-12-23T23:44:36.072841+00:00"
     },
     "2492": {
       "symbol": "2492.TW",
       "price": 205.5,
-      "previousClose": 232.0,
+      "previousClose": 222.5,
       "currency": "TWD",
       "exchange": "TAI",
       "marketState": null,
@@ -752,11 +752,11 @@
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:18.560551+00:00"
+      "updatedAt": "2026-12-23T23:44:36.407603+00:00"
     },
     "EOS.AX": {
       "symbol": "EOS.AX",
-      "price": 7.87,
+      "price": 7.7,
       "previousClose": 7.87,
       "currency": "AUD",
       "exchange": "ASX",
@@ -771,23 +771,23 @@
             "sessionDate": "2026-08-21",
             "price": 8.9,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -11.573
+            "performancePct": -13.4831
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-26T02:11:31.000Z",
             "sessionDate": "2026-08-26",
             "price": 11.24,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -29.9822
+            "performancePct": -31.4947
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:18.877380+00:00"
+      "updatedAt": "2026-12-23T23:44:36.719288+00:00"
     },
     "ADYEN": {
       "symbol": "ADYEN.AS",
       "price": 844.6,
-      "previousClose": 853.099976,
+      "previousClose": 839.599976,
       "currency": "EUR",
       "exchange": "AMS",
       "marketState": null,
@@ -812,11 +812,11 @@
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:19.188126+00:00"
+      "updatedAt": "2026-12-23T23:44:37.031411+00:00"
     },
     "AMZN": {
       "symbol": "AMZN",
-      "price": 272.4,
+      "price": 273.24,
       "previousClose": 269.619995,
       "currency": "USD",
       "exchange": "NMS",
@@ -831,22 +831,22 @@
             "sessionDate": "2026-08-17",
             "price": 261.309998,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 4.244
+            "performancePct": 4.5655
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 261.309998,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 4.244
+            "performancePct": 4.5655
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:19.513373+00:00"
+      "updatedAt": "2026-12-23T23:44:37.338136+00:00"
     },
     "ASTS": {
       "symbol": "ASTS",
-      "price": 28.685,
+      "price": 28.56,
       "previousClose": 32.830002,
       "currency": "USD",
       "exchange": "NMS",
@@ -861,22 +861,22 @@
             "sessionDate": "2026-08-17",
             "price": 71.139999,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -59.6781
+            "performancePct": -59.8538
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 71.139999,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -59.6781
+            "performancePct": -59.8538
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:19.839521+00:00"
+      "updatedAt": "2026-12-23T23:44:37.648519+00:00"
     },
     "AXON": {
       "symbol": "AXON",
-      "price": 424.735,
+      "price": 423.93,
       "previousClose": 445.76001,
       "currency": "USD",
       "exchange": "NMS",
@@ -891,22 +891,22 @@
             "sessionDate": "2026-08-17",
             "price": 604.320007,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -29.7169
+            "performancePct": -29.8501
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 604.320007,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -29.7169
+            "performancePct": -29.8501
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:20.155096+00:00"
+      "updatedAt": "2026-12-23T23:44:37.962139+00:00"
     },
     "BEPC": {
       "symbol": "BEPC",
-      "price": 36.22,
+      "price": 35.88,
       "previousClose": 36.349998,
       "currency": "USD",
       "exchange": "NYQ",
@@ -921,22 +921,22 @@
             "sessionDate": "2026-08-17",
             "price": 34.281841,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 5.6536
+            "performancePct": 4.6618
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 34.281841,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 5.6536
+            "performancePct": 4.6618
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:20.526926+00:00"
+      "updatedAt": "2026-12-23T23:44:38.268346+00:00"
     },
     "CRWD": {
       "symbol": "CRWD",
-      "price": 256.54,
+      "price": 257.07,
       "previousClose": 256.119995,
       "currency": "USD",
       "exchange": "NMS",
@@ -951,22 +951,22 @@
             "sessionDate": "2026-08-17",
             "price": 213.899994,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 19.9346
+            "performancePct": 20.1823
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 213.899994,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 19.9346
+            "performancePct": 20.1823
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:20.961264+00:00"
+      "updatedAt": "2026-12-23T23:44:38.570008+00:00"
     },
     "CWEN": {
       "symbol": "CWEN",
-      "price": 32.14,
+      "price": 32.31,
       "previousClose": 32.779999,
       "currency": "USD",
       "exchange": "NYQ",
@@ -981,22 +981,22 @@
             "sessionDate": "2026-08-17",
             "price": 33.119247,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -2.9567
+            "performancePct": -2.4434
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 33.119247,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -2.9567
+            "performancePct": -2.4434
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:21.291940+00:00"
+      "updatedAt": "2026-12-23T23:44:38.878746+00:00"
     },
     "GOOGL": {
       "symbol": "GOOGL",
-      "price": 288.935,
+      "price": 289.42,
       "previousClose": 290.160004,
       "currency": "USD",
       "exchange": "NMS",
@@ -1011,18 +1011,18 @@
             "sessionDate": "2026-08-17",
             "price": 343.514038,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -15.8884
+            "performancePct": -15.7473
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 343.514038,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -15.8884
+            "performancePct": -15.7473
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:21.681775+00:00"
+      "updatedAt": "2026-12-23T23:44:39.179665+00:00"
     },
     "GRG": {
       "symbol": "GRG.L",
@@ -1052,12 +1052,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:22.077693+00:00"
+      "updatedAt": "2026-12-23T23:44:39.507727+00:00"
     },
     "IBE": {
       "symbol": "IBE.MC",
       "price": 23.88,
-      "previousClose": 23.719999,
+      "previousClose": 23.469999,
       "currency": "EUR",
       "exchange": "MCE",
       "marketState": null,
@@ -1082,7 +1082,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:22.452018+00:00"
+      "updatedAt": "2026-12-23T23:44:39.844109+00:00"
     },
     "IIND": {
       "symbol": "IIND.L",
@@ -1112,11 +1112,11 @@
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:22.765231+00:00"
+      "updatedAt": "2026-12-23T23:44:40.148705+00:00"
     },
     "IREN": {
       "symbol": "IREN",
-      "price": 12.42,
+      "price": 12.65,
       "previousClose": 13.5,
       "currency": "USD",
       "exchange": "NMS",
@@ -1131,22 +1131,22 @@
             "sessionDate": "2026-08-17",
             "price": 44.900002,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -72.3385
+            "performancePct": -71.8263
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 44.900002,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -72.3385
+            "performancePct": -71.8263
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:23.088010+00:00"
+      "updatedAt": "2026-12-23T23:44:40.471363+00:00"
     },
     "ISRG": {
       "symbol": "ISRG",
-      "price": 435.73,
+      "price": 436.0,
       "previousClose": 429.899994,
       "currency": "USD",
       "exchange": "NMS",
@@ -1161,22 +1161,22 @@
             "sessionDate": "2026-08-17",
             "price": 390.329987,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 11.6312
+            "performancePct": 11.7004
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 390.329987,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 11.6312
+            "performancePct": 11.7004
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:23.445760+00:00"
+      "updatedAt": "2026-12-23T23:44:40.775136+00:00"
     },
     "LMT": {
       "symbol": "LMT",
-      "price": 621.575,
+      "price": 620.56,
       "previousClose": 609.809998,
       "currency": "USD",
       "exchange": "NYQ",
@@ -1189,24 +1189,24 @@
           "firstDisclosureAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
-            "price": 586.611389,
+            "price": 586.611328,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 5.9603
+            "performancePct": 5.7873
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
-            "price": 586.611389,
+            "price": 586.611328,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 5.9603
+            "performancePct": 5.7873
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:23.791894+00:00"
+      "updatedAt": "2026-12-23T23:44:41.125796+00:00"
     },
     "MELI": {
       "symbol": "MELI",
-      "price": 1518.37,
+      "price": 1517.36,
       "previousClose": 1488.75,
       "currency": "USD",
       "exchange": "NMS",
@@ -1221,22 +1221,22 @@
             "sessionDate": "2026-08-17",
             "price": 1787.569946,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -15.0595
+            "performancePct": -15.116
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 1787.569946,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -15.0595
+            "performancePct": -15.116
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:24.138971+00:00"
+      "updatedAt": "2026-12-23T23:44:41.434760+00:00"
     },
     "NKTR": {
       "symbol": "NKTR",
-      "price": 27.43,
+      "price": 27.17,
       "previousClose": 28.26,
       "currency": "USD",
       "exchange": "NCM",
@@ -1251,22 +1251,22 @@
             "sessionDate": "2026-08-17",
             "price": 72.669998,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -62.254
+            "performancePct": -62.6118
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 72.669998,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -62.254
+            "performancePct": -62.6118
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:24.452519+00:00"
+      "updatedAt": "2026-12-23T23:44:41.750281+00:00"
     },
     "NU": {
       "symbol": "NU",
-      "price": 13.265,
+      "price": 13.24,
       "previousClose": 12.87,
       "currency": "USD",
       "exchange": "NYQ",
@@ -1281,22 +1281,22 @@
             "sessionDate": "2026-08-17",
             "price": 14.74,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -10.0068
+            "performancePct": -10.1764
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 14.74,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -10.0068
+            "performancePct": -10.1764
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:24.780034+00:00"
+      "updatedAt": "2026-12-23T23:44:42.062966+00:00"
     },
     "NVDA": {
       "symbol": "NVDA",
-      "price": 139.057,
+      "price": 140.81,
       "previousClose": 141.440002,
       "currency": "USD",
       "exchange": "NMS",
@@ -1311,22 +1311,22 @@
             "sessionDate": "2026-08-17",
             "price": 224.399841,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -38.0316
+            "performancePct": -37.2504
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 224.399841,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -38.0316
+            "performancePct": -37.2504
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:25.118138+00:00"
+      "updatedAt": "2026-12-23T23:44:42.375957+00:00"
     },
     "NVO": {
       "symbol": "NVO",
-      "price": 39.155,
+      "price": 39.28,
       "previousClose": 38.139999,
       "currency": "USD",
       "exchange": "NYQ",
@@ -1341,22 +1341,22 @@
             "sessionDate": "2026-08-17",
             "price": 44.880001,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -12.7562
+            "performancePct": -12.4777
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 44.880001,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -12.7562
+            "performancePct": -12.4777
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:25.486142+00:00"
+      "updatedAt": "2026-12-23T23:44:42.703308+00:00"
     },
     "PANW": {
       "symbol": "PANW",
-      "price": 496.0,
+      "price": 496.6,
       "previousClose": 493.26001,
       "currency": "USD",
       "exchange": "NMS",
@@ -1371,22 +1371,22 @@
             "sessionDate": "2026-08-17",
             "price": 375.76001,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 31.9991
+            "performancePct": 32.1588
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 375.76001,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 31.9991
+            "performancePct": 32.1588
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:25.824299+00:00"
+      "updatedAt": "2026-12-23T23:44:43.015653+00:00"
     },
     "PLTR": {
       "symbol": "PLTR",
-      "price": 207.53,
+      "price": 207.83,
       "previousClose": 207.039993,
       "currency": "USD",
       "exchange": "NMS",
@@ -1401,22 +1401,22 @@
             "sessionDate": "2026-08-17",
             "price": 172.550003,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 20.2724
+            "performancePct": 20.4462
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 172.550003,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 20.2724
+            "performancePct": 20.4462
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:26.145717+00:00"
+      "updatedAt": "2026-12-23T23:44:43.324612+00:00"
     },
     "RKLB": {
       "symbol": "RKLB",
-      "price": 57.01,
+      "price": 57.395,
       "previousClose": 61.119999,
       "currency": "USD",
       "exchange": "NMS",
@@ -1431,22 +1431,22 @@
             "sessionDate": "2026-08-17",
             "price": 82.080002,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -30.5434
+            "performancePct": -30.0743
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 82.080002,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -30.5434
+            "performancePct": -30.0743
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:26.461578+00:00"
+      "updatedAt": "2026-12-23T23:44:43.638318+00:00"
     },
     "SE": {
       "symbol": "SE",
-      "price": 76.12,
+      "price": 76.22,
       "previousClose": 75.739998,
       "currency": "USD",
       "exchange": "NYQ",
@@ -1461,22 +1461,22 @@
             "sessionDate": "2026-08-17",
             "price": 119.449997,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -36.2746
+            "performancePct": -36.1909
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 119.449997,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -36.2746
+            "performancePct": -36.1909
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:26.776452+00:00"
+      "updatedAt": "2026-12-23T23:44:43.945437+00:00"
     },
     "TMDX": {
       "symbol": "TMDX",
-      "price": 97.7,
+      "price": 98.64,
       "previousClose": 95.535004,
       "currency": "USD",
       "exchange": "NGM",
@@ -1491,22 +1491,22 @@
             "sessionDate": "2026-08-17",
             "price": 88.349998,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 10.5829
+            "performancePct": 11.6469
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 88.349998,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 10.5829
+            "performancePct": 11.6469
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:27.086100+00:00"
+      "updatedAt": "2026-12-23T23:44:44.253517+00:00"
     },
     "TSLA": {
       "symbol": "TSLA",
-      "price": 394.01,
+      "price": 394.02,
       "previousClose": 391.540009,
       "currency": "USD",
       "exchange": "NMS",
@@ -1521,22 +1521,22 @@
             "sessionDate": "2026-08-17",
             "price": 339.299988,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 16.1244
+            "performancePct": 16.1273
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 339.299988,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": 16.1244
+            "performancePct": 16.1273
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:27.417656+00:00"
+      "updatedAt": "2026-12-23T23:44:44.553028+00:00"
     },
     "UBER": {
       "symbol": "UBER",
-      "price": 61.495,
+      "price": 61.22,
       "previousClose": 60.419998,
       "currency": "USD",
       "exchange": "NYQ",
@@ -1551,18 +1551,18 @@
             "sessionDate": "2026-08-17",
             "price": 74.989998,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -17.9957
+            "performancePct": -18.3624
           },
           "lastActionAnchor": {
             "eventAt": "2026-08-15T12:00:00.000Z",
             "sessionDate": "2026-08-17",
             "price": 74.989998,
             "method": "first-market-close-on-or-after-disclosure-date",
-            "performancePct": -17.9957
+            "performancePct": -18.3624
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:27.727690+00:00"
+      "updatedAt": "2026-12-23T23:44:44.857416+00:00"
     },
     "CCXI": {
       "symbol": "CCXI",
@@ -1620,7 +1620,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-23T19:04:12.505589+00:00"
+      "updatedAt": "2026-12-23T23:44:30.602295+00:00"
     }
   },
   "failures": [],
